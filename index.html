@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chúc mừng 20/10 💐</title>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Nút nhận lời chúc -->
+<div class="center-message">
+  <strong>💖 Chúc Mừng 20/10 💖</strong>
+  <span>Chúc bạn luôn xinh đẹp, hạnh phúc và tràn đầy yêu thương!</span><br>
+  <button id="receiveBtn">Nhận lời chúc 💌</button>
+</div>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <img src="your_image_here.jpg" alt="Lời chúc">
+  <p>“Bạn sẽ không phải vì ai mà hóa trang thành hoa hồng.<br>
+     Mà bạn sẽ trở thành hướng dương của riêng mình.<br>
+     Mong rằng bạn sẽ có một ngày 20/10 thật hạnh phúc 💐”</p>
+</div>
+
+<!-- Bó hoa 3D chính giữa -->
+<div class="bouquet" id="bouquet">
+  <!-- Hoa hồng -->
+  <div class="flower flower-rose">
+    <div class="flower__leafs">
+      <div class="flower__leaf" style="--i:0"></div>
+      <div class="flower__leaf" style="--i:1"></div>
+      <div class="flower__leaf" style="--i:2"></div>
+      <div class="flower__leaf" style="--i:3"></div>
+      <div class="flower__leaf" style="--i:4"></div>
+      <div class="flower__leaf" style="--i:5"></div>
+      <div class="flower__leaf" style="--i:6"></div>
+      <div class="flower__leaf" style="--i:7"></div>
+    </div>
+    <div class="flower__center"></div>
+    <div class="flower__stem"></div>
+    <div class="flower__leafs2"></div>
+  </div>
+
+  <!-- Hoa hướng dương -->
+  <div class="flower flower-sun">
+    <div class="flower__leafs">
+      <div class="flower-sun__leaf" style="--i:0"></div>
+      <div class="flower-sun__leaf" style="--i:1"></div>
+      <div class="flower-sun__leaf" style="--i:2"></div>
+      <div class="flower-sun__leaf" style="--i:3"></div>
+      <div class="flower-sun__leaf" style="--i:4"></div>
+      <div class="flower-sun__leaf" style="--i:5"></div>
+      <div class="flower-sun__leaf" style="--i:6"></div>
+      <div class="flower-sun__leaf" style="--i:7"></div>
+    </div>
+    <div class="flower-sun__center"></div>
+    <div class="flower__stem"></div>
+    <div class="flower__leafs2"></div>
+  </div>
+</div>
+
+<!-- Cánh hoa rơi -->
+<script src="script.js"></script>
+</body>
+</html>
